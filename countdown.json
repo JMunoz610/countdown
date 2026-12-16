@@ -1,14 +1,14 @@
 {
-  "weeks_left": 56,
-  "days_left": 392,
-  "hours_left": 9410,
+  "weeks_left": 55,
+  "days_left": 390,
+  "hours_left": 9383,
   "birth_date": "2003-06-10",
   "start_date": "2026-01-11",
   "goal_date": "2028-01-11",
   "current_age": 23,
-  "percent_birth_to_30": 78.38,
-  "percent_start_to_goal": 46.16,
-  "days_since_start": 337,
-  "last_updated": "2026-12-14T21:51:40.684836+00:00",
+  "percent_birth_to_30": 78.39,
+  "percent_start_to_goal": 46.44,
+  "days_since_start": 339,
+  "last_updated": "2026-12-16T00:50:38.472897+00:00",
   "note": "Countdown to 30th birthday!"
 }
